@@ -4,3 +4,14 @@
 *_1to1.svg
 *.zip
 !/leneo85/PETG_空载试装.zip
+
+# Ready-to-open prototype and reusable interfaces for the Ø85 bench trial.
+!/leneo85/module.step
+!/leneo85/wheel_swap.png
+!/wheel152/module.step
+!/wheel152/metal/*.step
+!/wheel152/print/*.stl
+!/wheel152/chassis_1to1.svg
+!/wheel152/module.png
+!/wheel152/drive_detail.png
+!/wheeltec217/test_cart_views.png

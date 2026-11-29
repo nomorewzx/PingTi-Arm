@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="157mm" viewBox="0 0 154 157">
+<title>152 mm 舵轮车架开孔模板 1:1</title>
+<rect width="154" height="157" fill="white"/>
+<g fill="none" stroke="#263e4a" stroke-width=".28" transform="translate(77 68)">
+ <rect x="-56" y="-56" width="112" height="112" stroke="#8197a3" stroke-dasharray="2 1"/>
+ <rect x="-42" y="-40" width="84" height="80" rx="2"/>
+ <circle cx="-48" cy="-48" r="2.75"/><circle cx="48" cy="-48" r="2.75"/>
+ <circle cx="-48" cy="48" r="2.75"/><circle cx="48" cy="48" r="2.75"/>
+ <path stroke="#86949a" stroke-dasharray="3 1" d="M-53 0h106 M0 -54v108 M-51 -48h6m-3 -3v6 M45 -48h6m-3 -3v6 M-51 48h6m-3 -3v6 M45 48h6m-3 -3v6"/>
+</g>
+<g font-family="sans-serif" fill="#263e4a" text-anchor="middle"><text x="77" y="7" font-size="4">车架开孔 · 打印 100% · 单位 mm</text><text x="77" y="59" font-size="4">切除 84 × 80，圆角 R2</text>
+<text x="77" y="79" font-size="3.4">84 的方向沿直行方向 X</text><text x="77" y="131" font-size="3.6">4 × Ø5.5，孔距 96 × 96；虚线为 M02 外廓</text>
+<text x="77" y="145" font-size="3.6">打印后实测标尺 50 mm</text></g>
+<path d="M52 153h50m-50 -2v4m50 -4v4" fill="none" stroke="#263e4a" stroke-width=".45"/>
+</svg>

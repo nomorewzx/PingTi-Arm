@@ -20,6 +20,7 @@
 
 
 ## Docs
+- [Orchard chassis prototype — Ø85 steer-drive module, CAD, BOM and bench setup (中文)](prototypes/swerve_test_cart/leneo85/README.md)
 - [Bills of Materials List](./docs/BOM_List.md) ｜ [Bills of Materials List 中文版](./docs/BOM_List_CN.md)
 - [3D Printing](./docs/3d_print.md)
 - [Assembly tutorial](./docs/Assembe_tutorial.md)

@@ -1,4 +1,35 @@
-# LeNeo Ø85 轮装入现有舵轮
+# 枣园采摘机器人 · Ø85 单舵轮试装交接
+
+截至 2026-11-29，已完成一只舵轮的 CAD、采购清单和 PETG 试装文件。已有飞特 STS3250、STS3215 各一只及飞特 USB 总线板。打印、实物组装、上电、负载和田间试验均待记录。下一步先装下半部，让 Ø85 实心轮在台架上离地低速正反转，确认通过后再接转向。CNC 放在 PETG 空载验证之后。
+
+## 新电脑先打开哪些文件
+
+| 要做的事 | 材料 |
+|---|---|
+| 看成品、对照结构高度 | [Ø85 总装 STEP](module.step) 和[与 Ø152 的等比例对照图](wheel_swap.png)。STEP 展示最初换轮时的几何，试装时的孔和台肩用下面的 PETG 版。 |
+| 看爆炸图、列采购单 | [6 页单舵轮 BOM PDF](../../../output/pdf/LeNeo85_单舵轮BOM.pdf)。前两页为转向和驱动层爆炸图，第 3–6 页列出规格、数量、淘宝商品或搜索链接及加工要求。 |
+| 打印下半部 | 取[原打印目录](../wheel152/print/)的 P01 轮叉、P02 驱动背板，加上[PETG 空载试装包](PETG_空载试装.zip)的 M03。ZIP 内“先读.txt”列有打印方向、攻牙和装配步骤。 |
+| 加上转向 | 同一 ZIP 中的 M01、M02 和配套 P03，另取原打印目录的 P04 方套、P05 桥板。每个图号各打印一次。 |
+| 准备后续 CNC 和台架安装面 | [M01–M03 铝件 STEP](../wheel152/metal/)、[原设计加工与装配说明](../wheel152/README.md)、[车架 1∶1 开孔图](../wheel152/chassis_1to1.svg)。开孔图使用 Ø152 设计沿用的安装接口。 |
+
+## 果园需求与选型
+
+- 枣树地有枣刺，选择实心胎。希望底盘低成本、容易组装、适合行间通行，车架能同时容纳升降柱和一个直径约 300 mm 的桶。升降柱只在 CAD 里组装过，实物尚未购买。
+- 之前现场试验的升降最高点约离地 1 m，据使用者估计能覆盖约 70% 的果实高度。原型可接受约 0.84 m；覆盖率仍以原 1 m 试验为依据。
+- 最终倾向四驱四转。第一步用一只舵轮学习传动、转向和装配；后续紧凑三轮试验车可用一只主动舵轮和两只从动脚轮。选择总线舵机是为了复用手里的舵机和驱动板，降低电机选型和电路设计的门槛。
+- 曾考虑商业底盘、Ø213 / 255 充气轮及 WHEELTEC Ø217 蜂窝实心轮。保留了[Ø217 三轮车设计](../wheeltec217/README.md)、[整车图](../wheeltec217/test_cart_views.png)和[固定前轮版本](../wheeltec217/fixed_drive/README.md)。Open MABEL 的三舵轮底盘是结构与控制参考。[Open MABEL](https://github.com/robotmabel/open_mabel)
+- 在输出扭矩相同且轮胎未打滑时，轮缘力等于轴上扭矩除以有效半径。先从 Ø152 × 46 试算，再换上 LeNeo Ø85 × 33.4 的现成实心轮看成品和离地高度。小轮在枣园土路的越障、下陷和附着仍待实测。[驱动力预估表](../wheeltec217/traction_estimate.xlsx)保存的是 Ø217 工况；算当前轮子时将工作表 C14、D14 的有效直径改为 85，并更新实测总重、轮载分配及滚阻。
+
+## 第一次台架试验
+
+1. **断电装轮。** 两只 KP08 在轮叉两侧支承 Ø8 × 135 mm 光轴。实购物料先确认轴能穿过整颗轮芯到达另一侧 KP08，且随轮 Ø8 六角夹能在圆光轴上传扭。驱动侧的 M03 与金属主动舵盘配合，舵盘的四个 M3 孔位于 Ø14 节圆。轮毂和 M03 与轴的交界处各画一道对齐线。
+2. **测驱动。** 先松开 M03，手转轮子一周检查卡点、擦碰和偏摆。固定轮叉，保持轮胎悬空。单独用 USB 板和符合铭牌的外部电源连接 STS3250，设速度模式，低速点动，停稳再反转。记录对齐线、轴窜动和电流变化。打滑、开裂或明显卡滞时停机修配。
+3. **测转向。** 转向阶段改为固定 M02、让轮叉自由旋转。STS3215 单独设好直行中位，断电后装方套；先停住驱动轮，左右各试约 10° 后回中。两舵机使用不同 ID，若额定电压不同则分别供电。手动检查线束余量后再逐步扩大转角。
+4. **记录后出图。** 架空正反转顺畅、两条对齐线保持一致、转向能回中后，将实测轮毂/轴、孔径、干涉点和修配后的台肩尺寸写入本目录，再出金属版。正式承重、牵引、温升和枣园土路试验另行记录。对升起机械臂、桶装满时最重一角的轮载也要实测。
+
+PETG 试装版的 M01 四个 M4 攻牙孔为 Ø3.3 底孔，M02 六个 M3 和 M03 横向夹口的攻牙侧为 Ø2.5 底孔。备 M4×0.7 和 M3×0.5 手用丝锥。M01 与配套 P03 的轴承接触台肩均改为 Ø35.8 mm；原 CNC M01 为 Ø36.6 mm，而 THK RU42 标注的内圈台肩上限为 Ø36 mm。加工时按实购轴承图和试装尺寸定稿。三件 6061-T6 铝件各做一件的参考预算为人民币 220–520 元、运费另计，其中 M03 约 120–300 元；这些是单件预算，尚无商家报价。[THK RU42 尺寸表](https://tech.thk.com/en/products/pdfs/en_a18_022.pdf)
+
+## 已核对的 CAD 尺寸
 
 [着地总装及等比例对照图](wheel_swap.png) · [带颜色的装配 STEP](module.step)
 
@@ -19,6 +50,16 @@
 
 ## 模型来源
 
+LeNeo — Mobile Lifting Robot. Copyright 2026 llros007 and LeNeo contributors. 本版使用上游左轮参考几何并重新定位，补齐示意侧壁。来源、改动和上游第三方资产说明一并保留。[LeNeo NOTICE](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/NOTICE) · [上游许可](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/LICENSE)
+
 - 轮胎规格和轮侧联轴器取自 [LeNeo 配件清单第 12 项](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/hardware/BOM.md#item-12)。
 - 轮辋和轮毂引用 [LeNeo 原装配 STEP](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/hardware/leneo.step) 的左轮参考件，重新与本舵轮的轴线对中；STEP 胎体在原外圈模型与轮辋之间补了名义侧壁。渲染图的胎纹使用 [LeNeo 左主动轮胎面网格](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/simulation/assets/leneo_description/meshes/cad/left_drive_wheel_link__rubber.obj)。[上游几何来源说明](https://github.com/llros007/leneo/blob/6777d1e3deddc612535128f6b4d67b6f5eca575d/simulation/assets/leneo_description/LICENSES.md)
 - [生成脚本](wheel_swap.py) 的两个位置参数依次为上述上游 STEP 和 OBJ。其余零件从相邻目录的 Ø152 总装读取。
+
+已提交的 STEP、STL、PDF、XLSX 和 ZIP 均可直接打开。需要修改 PETG 试装版时，用 Python 3.12 安装仓库根目录的 `Simulation/mobile_picker/requirements.txt` 及 `matplotlib==3.11.2`，然后在仓库根目录运行：
+
+```sh
+python prototypes/swerve_test_cart/leneo85/build_petg.py ./petg-out
+```
+
+在新会话里可直接说：“请读 `prototypes/swerve_test_cart/leneo85/README.md`。我在做第一只枣园采摘机器人舵轮，按其中的台架步骤继续。先问我实际已经打印、收到和测过哪些零件。”
