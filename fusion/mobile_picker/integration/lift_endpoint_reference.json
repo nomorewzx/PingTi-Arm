@@ -1,0 +1,12 @@
+{
+  "component": "15_升起300mm终点检查参考_默认隐藏:1",
+  "copied_bodies": 153,
+  "stroke_mm": 300,
+  "assumptions": [
+    "Current source pose treated as retracted",
+    "Two-stage extension illustrated as 150mm middle and 300mm inner/top displacement; manufacturer internal mechanism not verified"
+  ],
+  "interaction": "Toggle endpoint reference together with h300 chain state; original mechanical groups hidden for the raised review view",
+  "parametric_motion": "Reference poses, not a driven lift mechanism",
+  "default_visible": false
+}

@@ -1,0 +1,68 @@
+{
+  "seed": 19,
+  "max_base_speed_m_s": 0.1,
+  "max_yaw_speed_rad_s": 0.35,
+  "wheel_radius_m": 0.075,
+  "track_width_m": 0.348,
+  "camera_fovy_deg": {
+    "top": 110,
+    "wrist": 100
+  },
+  "target_standoff_m": 1.15,
+  "arm_navigation_pose": {
+    "base_yaw": 0,
+    "shoulder_pitch": 0,
+    "elbow_pitch": 1.25,
+    "wrist_pitch": -1.65,
+    "wrist_roll": 0.0,
+    "gripper_moving": 0,
+    "lift_mid": 0.0,
+    "lift_top": 0.0
+  },
+  "arm_observation_speed_rad_s": 0.25,
+  "arm_observation_accel_rad_s2": 0.5,
+  "available_environment_observations": [
+    "top_rgb",
+    "wrist_rgb"
+  ],
+  "robot_feedback": "Existing joint readings only for camera FK / motor servo",
+  "IL_policy_implemented": false,
+  "navigation_scope": "Natural RGB bark / branching / trunk features, calibrated two-view triangulation and local visual servo; no supplied tree map or artificial signs",
+  "dynamics_scope": "6-DOF contact-driven rigid chassis, estimated inertia/friction/5-Nm motor caps, no suspension/soil deformation",
+  "arm_stow_pose": {
+    "base_yaw": 1.5707963267948966,
+    "shoulder_pitch": -1.4,
+    "elbow_pitch": 1.4,
+    "wrist_pitch": 1.5707963267948966,
+    "wrist_roll": 0.0,
+    "gripper_moving": 0,
+    "lift_mid": 0.0,
+    "lift_top": 0.0
+  },
+  "arm_observation_seed": {
+    "base_yaw": 0,
+    "shoulder_pitch": 0,
+    "elbow_pitch": 0.8,
+    "wrist_pitch": -1.8,
+    "wrist_roll": 0.0,
+    "gripper_moving": 0,
+    "lift_mid": 0.0,
+    "lift_top": 0.0
+  },
+  "safety_clearance_m": 0.008,
+  "pose_transition_max_velocity_rad_s": 0.25,
+  "pose_transition_max_acceleration_rad_s2": 0.5,
+  "arm_stow_release_waypoints": [
+    {
+      "base_yaw": 1.5707963267948966,
+      "shoulder_pitch": 0,
+      "elbow_pitch": 1.25,
+      "wrist_pitch": -1.65,
+      "wrist_roll": 0.0,
+      "gripper_moving": 0,
+      "lift_mid": 0.0,
+      "lift_top": 0.0
+    }
+  ],
+  "arm_stow_reference": "SO-ARM official folded Rest physical shape; base yaw +90 degrees avoids fixed rear camera mast; values are CAD radians, not normalized LeRobot calibration"
+}

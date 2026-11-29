@@ -1,0 +1,14 @@
+*.log
+*.png
+/Mobile_Picker_Assembly_A.step
+/artifact_manifest.json
+/build_log.json
+/export_results.json
+/setup_log.json
+/details/capture_results.json
+/integration/capture_results_integration.json
+/integration/diagnostics_history/
+/integration/exports/*.stl
+/integration/integrated_artifact_manifest.json
+/integration/integrated_export_results.json
+/integration/sources/radxa_rock5bp_v12_2d.zip

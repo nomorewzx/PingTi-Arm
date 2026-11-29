@@ -1,0 +1,381 @@
+{
+  "method": "Native Fusion 50% side/top captures, registered eroded robot masks; per-material median RGB response fit for classic MuJoCo rendering",
+  "scope": "Approximate display appearance only, not measured reflectance or a physical material identification",
+  "inspection_headlight": {
+    "ambient": [
+      0.58,
+      0.58,
+      0.58
+    ],
+    "diffuse": [
+      0.45,
+      0.45,
+      0.45
+    ],
+    "specular": [
+      0.04,
+      0.04,
+      0.04
+    ]
+  },
+  "inspection_key_diffuse": [
+    0.08,
+    0.08,
+    0.08
+  ],
+  "materials": {
+    "fusion_steel_satin": {
+      "source_rgba": [
+        0.627450980392157,
+        0.627450980392157,
+        0.627450980392157,
+        1.0
+      ],
+      "render_rgba": [
+        0.5368191721132898,
+        0.5261234928754112,
+        0.5027402265253929,
+        1.0
+      ],
+      "measurements": [
+        {
+          "view": "side",
+          "geom": "visual_roll_arm_0",
+          "pixels": 50307,
+          "native_median_rgb": [
+            134.0,
+            135.0,
+            129.0
+          ],
+          "render_median_rgb": [
+            161.0,
+            161.0,
+            161.0
+          ]
+        },
+        {
+          "view": "side",
+          "geom": "visual_jaw_arm_0",
+          "pixels": 1963,
+          "native_median_rgb": [
+            142.0,
+            144.0,
+            139.0
+          ],
+          "render_median_rgb": [
+            150.0,
+            150.0,
+            150.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_arm_0",
+          "pixels": 36996,
+          "native_median_rgb": [
+            154.0,
+            150.0,
+            138.0
+          ],
+          "render_median_rgb": [
+            180.0,
+            180.0,
+            180.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_jaw_arm_0",
+          "pixels": 37544,
+          "native_median_rgb": [
+            171.0,
+            165.0,
+            152.0
+          ],
+          "render_median_rgb": [
+            183.0,
+            183.0,
+            183.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_black_0",
+          "pixels": 9582,
+          "native_median_rgb": [
+            116.0,
+            111.0,
+            100.0
+          ],
+          "render_median_rgb": [
+            190.0,
+            190.0,
+            190.0
+          ]
+        }
+      ]
+    },
+    "fusion_integration_black": {
+      "source_rgba": [
+        0.156862745098039,
+        0.184313725490196,
+        0.227450980392157,
+        1.0
+      ],
+      "render_rgba": [
+        0.0019129603060736463,
+        0.001900343470721621,
+        0.0019275506812894661,
+        1.0
+      ],
+      "measurements": [
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_01",
+          "pixels": 120,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            41.0,
+            48.0,
+            59.0
+          ]
+        },
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_02",
+          "pixels": 126,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            41.0,
+            48.0,
+            59.0
+          ]
+        },
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_05",
+          "pixels": 75,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            42.0,
+            49.0,
+            61.0
+          ]
+        },
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_06",
+          "pixels": 78,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            42.0,
+            49.0,
+            60.0
+          ]
+        },
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_12",
+          "pixels": 4231,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            41.0,
+            48.0,
+            59.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_05",
+          "pixels": 166,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            41.0,
+            49.0,
+            59.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_06",
+          "pixels": 140,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            39.0,
+            46.0,
+            56.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_07",
+          "pixels": 166,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            42.0,
+            49.0,
+            60.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_08",
+          "pixels": 140,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            39.0,
+            46.0,
+            56.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_12",
+          "pixels": 1938,
+          "native_median_rgb": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "render_median_rgb": [
+            42.0,
+            49.0,
+            60.0
+          ]
+        }
+      ]
+    },
+    "fusion_integration_green": {
+      "source_rgba": [
+        0.16078431372549,
+        0.525490196078431,
+        0.294117647058824,
+        1.0
+      ],
+      "render_rgba": [
+        0.023964681009824622,
+        0.1451173850835297,
+        0.051320397781016006,
+        1.0
+      ],
+      "measurements": [
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_11",
+          "pixels": 301,
+          "native_median_rgb": [
+            5.0,
+            45.0,
+            14.0
+          ],
+          "render_median_rgb": [
+            43.0,
+            139.0,
+            78.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_11",
+          "pixels": 13930,
+          "native_median_rgb": [
+            6.0,
+            24.0,
+            10.0
+          ],
+          "render_median_rgb": [
+            33.0,
+            105.0,
+            59.0
+          ]
+        }
+      ]
+    },
+    "fusion_integration_cyan": {
+      "source_rgba": [
+        0.137254901960784,
+        0.619607843137255,
+        0.737254901960784,
+        1.0
+      ],
+      "render_rgba": [
+        0.0168992521933698,
+        0.2674892395982784,
+        0.3604648712977276,
+        1.0
+      ],
+      "measurements": [
+        {
+          "view": "side",
+          "geom": "visual_roll_fusion_13",
+          "pixels": 50726,
+          "native_median_rgb": [
+            5.0,
+            76.0,
+            105.0
+          ],
+          "render_median_rgb": [
+            37.0,
+            164.0,
+            194.0
+          ]
+        },
+        {
+          "view": "top",
+          "geom": "visual_roll_fusion_13",
+          "pixels": 42350,
+          "native_median_rgb": [
+            5.0,
+            72.0,
+            93.0
+          ],
+          "render_median_rgb": [
+            45.0,
+            180.0,
+            213.0
+          ]
+        }
+      ]
+    }
+  },
+  "reference_files": {
+    "side": "9c1a93793fe25502e6346f73787fe10fc8f5ebb27cafb78dd699ca834ba4981a",
+    "top": "c72561a5ce7dcfad459cafb94223055b6f3b381ed318391c8498ce3ee2bc776d"
+  }
+}

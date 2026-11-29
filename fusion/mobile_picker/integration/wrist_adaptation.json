@@ -1,0 +1,246 @@
+{
+  "component": "09_Plug-in腕部相机_沿用原夹爪:1",
+  "reuses_original_gripper": true,
+  "pilot_holes": {
+    "diameter_mm": 1.5,
+    "axis": "gripper local Y",
+    "x_mm": -30.2,
+    "z_mm": [
+      21.5,
+      34.2
+    ],
+    "ear_inner_y_abs_mm": 16.3,
+    "ear_thickness_mm": 3,
+    "screw": "M2x8 self-tapping, trial fit required"
+  },
+  "removed_clearance_volume_mm3": 135.17282248104675,
+  "jaw_samples": [
+    {
+      "jaw_angle_deg": -12,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": -10,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": -8,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": -6,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": -4,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": -2,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 2,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 4,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 6,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 8,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 10,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 12,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 14,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 16,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 18,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 20,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 22,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 24,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 26,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 28,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 30,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 32,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 34,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 36,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 38,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 40,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 42,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 44,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 46,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 48,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 50,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 52,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 54,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 56,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 58,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 60,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 62,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 64,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 66,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 68,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 70,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 72,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 74,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 76,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 78,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 80,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 82,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 84,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 86,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 88,
+      "intersection_mm3": 0.0
+    },
+    {
+      "jaw_angle_deg": 90,
+      "intersection_mm3": 0.0
+    }
+  ],
+  "static_checks": [
+    {
+      "part": "wrist_link:1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "gripper_mount:1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "STS3215_wrist_roll:1",
+      "intersection_mm3": 0.0
+    },
+    {
+      "part": "STS3215_gripper:1",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "scope": "Native adapter versus original geometry and full declared jaw range sampled every 2 deg; camera envelope, screws, dynamic cables, whole arm workspace and strength not validated"
+}

@@ -1,0 +1,27 @@
+{
+  "changes": [
+    "Repositioned four ROCK mounting standoffs at explicit official-DXF coordinates and regenerated bolts",
+    "Narrowed rear support feet to X60..80 and -80..-60 to clear carrier lip",
+    "Moved battery/controller fixed cables around tray edges and support posts",
+    "Added 8mm straight strain-relief lead at moving chain end",
+    "Moved both camera USB terminal stubs outside their plate/PCB envelopes"
+  ],
+  "upper_routes": [
+    {
+      "name": "腕部相机USB",
+      "upper_route_mm": 817.388122035507
+    },
+    {
+      "name": "Top相机USB",
+      "upper_route_mm": 721.0158808519194
+    },
+    {
+      "name": "机械臂USB",
+      "upper_route_mm": 276.26237921249265
+    },
+    {
+      "name": "机械臂12V供电",
+      "upper_route_mm": 128.74973442500024
+    }
+  ]
+}

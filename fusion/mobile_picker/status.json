@@ -1,0 +1,31 @@
+{
+  "stage": "integrated_layout_complete",
+  "fusion_document": "Mobile_Picker_Assembly_A_20261028",
+  "sources": "3 native assemblies inserted/copied; arm has 15 as-built joints",
+  "interfaces_executed": true,
+  "geometry_verified": true,
+  "blocker": null,
+  "verification": "verification.json",
+  "exported_version": 9,
+  "fasteners_refined": 20,
+  "manufacture_ready": false,
+  "datum_slot_direction_corrected": true,
+  "detail_views": "details/",
+  "standard_parts_variant": "proposed_not_modeled",
+  "integration_requirements": "integration/requirements.json",
+  "user_confirmed_lift_stroke_mm": 300,
+  "camera_reference_review": "integration/camera_reference_review.png",
+  "electrical_and_camera_layout": "modeled_with_controller_and_dc_dc_reservations",
+  "wrist_camera_mount": "plug_in_adapted_and_installed",
+  "baseline_geometry_verification": "verification.json",
+  "integration_verification": "integration/integration_verification.json",
+  "native_integrated_export": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102.f3d",
+  "step_integrated_export": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102_retracted.step",
+  "lift_motion": "300mm endpoint references; not a driven mechanism",
+  "battery_model": "BD-AGV2410 catalog envelope",
+  "power_branches_v": {
+    "lift": 24,
+    "rock5b_plus": 12,
+    "arm": 12
+  }
+}

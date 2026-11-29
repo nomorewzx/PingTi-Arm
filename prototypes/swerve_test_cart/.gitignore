@@ -1,0 +1,6 @@
+*.png
+*.stl
+*.step
+*_1to1.svg
+*.zip
+!/leneo85/PETG_空载试装.zip

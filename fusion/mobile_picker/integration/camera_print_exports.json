@@ -1,0 +1,30 @@
+{
+  "exports": [
+    {
+      "name": "Wrist_Plug_PingTi_Adapted_v1",
+      "stl": true,
+      "step": true,
+      "stl_units": "mm"
+    },
+    {
+      "name": "Top_Camera_2020_Head_v1",
+      "stl": true,
+      "step": true,
+      "stl_units": "mm"
+    }
+  ],
+  "camera_to_mount_checks": [
+    {
+      "part": "pcb",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    },
+    {
+      "part": "lens",
+      "before_mm3": 0.0,
+      "after_mm3": 0.0
+    }
+  ],
+  "wrist_camera_optical_direction": "Towards gripper workspace; PCB on outer side of flange, lens passes inward through opening",
+  "print_parts_status": "Geometric prototypes; printed fit, fastener strength and vibration/optical calibration require physical validation"
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "component": "角片M5x10:1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (1):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (2):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (3):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (4):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (5):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (6):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "角片M5x10 (7):1",
+    "tip_z": 204.5,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "压脚侧面M5x10:1",
+    "tip_abs_x": 84.5,
+    "slot_floor_abs_x": 84.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "压脚侧面M5x10 (1):1",
+    "tip_abs_x": 84.5,
+    "slot_floor_abs_x": 84.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "压脚侧面M5x10 (2):1",
+    "tip_abs_x": 84.5,
+    "slot_floor_abs_x": 84.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "压脚侧面M5x10 (3):1",
+    "tip_abs_x": 84.5,
+    "slot_floor_abs_x": 84.2,
+    "nominal_clearance": 0.3
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (1)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (2)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (3)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (4)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (5)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (6)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  },
+  {
+    "component": "下板M5x10_加1mm垫片_T槽固定 (7)",
+    "tip_z": 205,
+    "slot_floor_z": 204.2,
+    "nominal_clearance": 0.8
+  }
+]

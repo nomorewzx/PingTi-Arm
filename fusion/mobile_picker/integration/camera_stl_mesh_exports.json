@@ -1,0 +1,24 @@
+{
+  "exports": [
+    {
+      "name": "Wrist_Plug_PingTi_Adapted_v1",
+      "triangles": 317176,
+      "file_bytes": 15858884,
+      "units": "mm",
+      "source": "Fusion native result-body triangular mesh, 0.01mm surface deviation",
+      "file": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Wrist_Plug_PingTi_Adapted_v1.stl",
+      "native_solid": true,
+      "native_lumps": 1
+    },
+    {
+      "name": "Top_Camera_2020_Head_v1",
+      "triangles": 10204,
+      "file_bytes": 510284,
+      "units": "mm",
+      "source": "Fusion native result-body triangular mesh, 0.01mm surface deviation",
+      "file": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Top_Camera_2020_Head_v1.stl",
+      "native_solid": true,
+      "native_lumps": 1
+    }
+  ]
+}

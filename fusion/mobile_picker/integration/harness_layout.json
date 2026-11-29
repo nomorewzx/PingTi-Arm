@@ -1,0 +1,130 @@
+{
+  "stroke_mm": 300,
+  "chain": {
+    "length_mm": 760.0,
+    "nominal_pitch_mm": 20,
+    "links": 38,
+    "bend_radius_mm": 50.0,
+    "inner_width_height_mm": [
+      30,
+      20
+    ],
+    "outer_width_height_mm": [
+      40,
+      26
+    ],
+    "fixed_end_mm": [
+      135.0,
+      -50.0,
+      530.0
+    ],
+    "moving_end_retracted_mm": [
+      135.0,
+      50.0,
+      620.0
+    ],
+    "moving_end_extended_mm": [
+      135.0,
+      50.0,
+      920.0
+    ],
+    "selection": "Generic drag-chain geometry; vendor model and continuous-flex cable ratings not yet selected"
+  },
+  "height_samples": [
+    {
+      "lift_mm": 0,
+      "fixed_leg_mm": 256.4601836602552,
+      "moving_leg_mm": 346.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 223.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 50,
+      "fixed_leg_mm": 231.4601836602552,
+      "moving_leg_mm": 371.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 248.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 100,
+      "fixed_leg_mm": 206.4601836602552,
+      "moving_leg_mm": 396.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 273.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 150,
+      "fixed_leg_mm": 181.4601836602552,
+      "moving_leg_mm": 421.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 298.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 200,
+      "fixed_leg_mm": 156.4601836602552,
+      "moving_leg_mm": 446.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 323.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 250,
+      "fixed_leg_mm": 131.4601836602552,
+      "moving_leg_mm": 471.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 348.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    },
+    {
+      "lift_mm": 300,
+      "fixed_leg_mm": 106.46018366025521,
+      "moving_leg_mm": 496.4601836602552,
+      "bend_radius_mm": 50.0,
+      "bottom_centerline_z_mm": 373.5398163397448,
+      "analytical_length_mm": 760.0000000000001
+    }
+  ],
+  "cable_routes": [
+    {
+      "name": "腕部相机USB",
+      "fixed_route_mm": 845.2532483322145,
+      "chain_analytical_mm": 760.0,
+      "upper_route_mm": 817.388122035507,
+      "total_route_mm": 2422.6413703677217
+    },
+    {
+      "name": "Top相机USB",
+      "fixed_route_mm": 854.6834611478135,
+      "chain_analytical_mm": 760.0,
+      "upper_route_mm": 721.0158808519194,
+      "total_route_mm": 2335.699341999733
+    },
+    {
+      "name": "机械臂USB",
+      "fixed_route_mm": 864.2068742412627,
+      "chain_analytical_mm": 760.0,
+      "upper_route_mm": 276.26237921249265,
+      "total_route_mm": 1900.4692534537553
+    },
+    {
+      "name": "机械臂12V供电",
+      "fixed_route_mm": 621.1381437141982,
+      "chain_analytical_mm": 760.0,
+      "upper_route_mm": 128.74973442500024,
+      "total_route_mm": 1509.8878781391984
+    }
+  ],
+  "suggested_purchased_lengths_m": {
+    "wrist_camera_usb": 3,
+    "top_camera_usb": 3,
+    "arm_usb": 2,
+    "arm_power": 2
+  },
+  "scope": "Exact constant-length nominal chain centerline at endpoints and intermediate heights; upper arm cable path/connector termination is a schematic and not a full arm-motion flex validation",
+  "wrist_roll": "USB tether cannot support unlimited repeated wrist rotation; physical twist allowance and software limits must be set before use",
+  "fixed_feed": "Cables run outside the drag chain and enter from above; nominal 50mm fixed U-turn, avoiding doubled runs inside the carrier"
+}

@@ -1,0 +1,146 @@
+{
+  "source_cad": "fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102_retracted.step",
+  "source_cad_sha256": "4468ab730d3993577956e12308ac4e1584fbff4e725c3dd1ae2e7cfb4d432e89",
+  "engine": "MuJoCo 3.3.7",
+  "camera_module_size_mm": [
+    32,
+    32
+  ],
+  "camera_frame_size_px": [
+    640,
+    480
+  ],
+  "scene_seed": 42,
+  "robot_joint_source": "fusion/mobile_picker/integration/current_state.json",
+  "implementation": [
+    {
+      "file": "audit_gripper_import.py",
+      "sha256": "6ea92e38d58a52b8ae9d248abb105b3da8078aed3f8eba23e0e041a153111bf2"
+    },
+    {
+      "file": "build_assets.py",
+      "sha256": "ad222682a3c4976248edd0c07fb0e1656c98b255f1a4c6195cd8d8b545d712b7"
+    },
+    {
+      "file": "build_scene.py",
+      "sha256": "14957ce0dcef4a8782d21fb0198e0686be4d9ef5b083fecbec478c2aecda498a"
+    },
+    {
+      "file": "calibrate_fusion_appearance.py",
+      "sha256": "ba69ecd8d07cb43685cdc8f97bc32faa7db2a10e61db6d1c827483cd44353cb7"
+    },
+    {
+      "file": "controller.py",
+      "sha256": "72fe5fdec5bd3434f64426f2bd1191551b9279b174314acc6e7f09cf6bfed086"
+    },
+    {
+      "file": "fusion_appearance.py",
+      "sha256": "ff02bfb74118fc3d60d528d59fdba28773e124813ee95165242b2967c76fc9da"
+    },
+    {
+      "file": "fusion_gripper_audit.py",
+      "sha256": "5d16110bff8907b4292dde49c5d0a0fef7806865dea9c99ee71f33442d5cc538"
+    },
+    {
+      "file": "gripper.py",
+      "sha256": "d3a1c07ea78ae81233a1925fd2b155858bb17c8f4f36ec71cd7e2bcfde99fcee"
+    },
+    {
+      "file": "inspect_gripper.py",
+      "sha256": "285b122678e531e3a1b1025e7b57b99abb7b1e8f5e2c114625b84c102a036f70"
+    },
+    {
+      "file": "lift.py",
+      "sha256": "b02b88a86dd3fdd4cf79c2629ab0ab65ccbbc6c02889adb938fc2fff57e898ad"
+    },
+    {
+      "file": "match_gripper_views.py",
+      "sha256": "c0690ea2d065256644dbc83b1c59ff6be1b0c07509db6cc91e804f6791899ee3"
+    },
+    {
+      "file": "render_gripper_cycle.py",
+      "sha256": "38dd280a7117f290334fdd8b9be8a9f7a905e6e83591ddc2d78256bf17a30543"
+    },
+    {
+      "file": "robot_kinematics.py",
+      "sha256": "4446e4c92b7584d3c44b1bc3f6854e43c4511b2d3d5dc6e266508a6d3035224a"
+    },
+    {
+      "file": "run.py",
+      "sha256": "fe2dee9451ff263818cb40cdcde699aba9bd69b353ad748e07ca94378323d5cb"
+    },
+    {
+      "file": "test_gripper.py",
+      "sha256": "7e7e6354f65c945831391fd0d3fa15097d0632add3766acd8856464d9c5ff7a3"
+    },
+    {
+      "file": "test_lift.py",
+      "sha256": "9c318c86f5fe236626621f0015c1b5063cf8031ff2dbbe501ef2a7d784972c6e"
+    },
+    {
+      "file": "test_perception.py",
+      "sha256": "8da0d5ffcf62ccf7694642c4a90b300ac0fc7ede58d9ef0e18a6e1646f2e3c95"
+    },
+    {
+      "file": "validate_recording.py",
+      "sha256": "03e4bcf6ab3ab4709a7b3a5b0136edeead3c139e2c613d1a7bde9e409f097813"
+    },
+    {
+      "file": "vision.py",
+      "sha256": "7d162379a07ff5c50e2f5603d57f313248e5a83218d1a75d9f1878c465d7d594"
+    }
+  ],
+  "camera_calibration": "Declared simulated pinhole FOVs; CAD extrinsics, upright image orientation; not hardware-calibrated",
+  "input_boundary": "Controller receives RGB, joint positions and robot-only camera FK; no fruit truth coordinates",
+  "main_video": "outputs/harvest_lift_limited/synchronized.mp4",
+  "gripper_convention": "Nominal CAD 0% closed (-12 deg) to 100% open (90 deg); not hardware aperture calibration",
+  "correction_report": "outputs/gripper_inspection/correction_report.json",
+  "previous_recording_provenance": [
+    "outputs/first_harvest/implementation_manifest_original.json",
+    "outputs/gripper_corrected/implementation_manifest.json",
+    "outputs/gripper_gradual_harvest/implementation_manifest.json",
+    "outputs/harvest_fusion_materials/implementation_manifest.json"
+  ],
+  "native_fusion_import_audit": "outputs/gripper_fusion_materials/import_audit.json",
+  "unloaded_gripper_video": "outputs/gripper_fusion_materials/side_top.mp4",
+  "gripper_command_profile": "Continuous nominal goals, quintic smoothstep; harvest close/open 1.5 s; slow inspection close/open 4 s",
+  "gripper_materials": {
+    "source": "Fusion V9 STEP per-body styles/colors",
+    "translated_appearance": "Robot-only native Fusion side/top screenshot response fit; approximate classic MuJoCo display materials",
+    "manifest": "assets/fusion_gripper_materials.json",
+    "calibration": "assets/fusion_appearance_calibration.json",
+    "remaining_difference": "Fusion edge outlines and CAD grid; differing outdoor/studio light response"
+  },
+  "model_artifacts": [
+    {
+      "file": "orchard.xml",
+      "sha256": "dd44bda6769a1dc62e0087fdb7885460707ad117b142d91f93a95400a2df8478"
+    },
+    {
+      "file": "robot_kinematics.xml",
+      "sha256": "01f8d218230d8e875a282db744f2d960760ff0d5fa4ff77192664efdc67614b2"
+    },
+    {
+      "file": "config.json",
+      "sha256": "754a4d1a6acc4710d42b3ef849d0021a5d4b26af35929a8fc5a37f0af0038531"
+    },
+    {
+      "file": "assets/fusion_gripper_materials.json",
+      "sha256": "9a6253eb569d085de680e2993436989a5e3cd7450d25d28ea95c7685232b2027"
+    },
+    {
+      "file": "assets/fusion_appearance_calibration.json",
+      "sha256": "7ce350f9752aadbe2b104eaa21c1d7ff101f5e997be72d770de03e6817b955f4"
+    }
+  ],
+  "lift_motion_limits": {
+    "max_velocity_m_s": 0.02,
+    "max_acceleration_m_s2": 0.04,
+    "stroke_m": 0.3,
+    "planning_margin": 0.95,
+    "source": "User-approved provisional simulation assumptions; not vendor specifications"
+  },
+  "lift_reference": "Continuous cosine ramps with cruise, physics-rate sampling, 95% planning margin; no qpos/qvel clipping",
+  "lift_validation": "outputs/harvest_lift_limited/lift_validation.json",
+  "unit_tests_passed": 14
+}

@@ -1,0 +1,195 @@
+{
+  "updated_date": "2026-11-02",
+  "cad_baseline": "Mobile_Picker_Assembly_A_20261028 V7",
+  "cad_modified": true,
+  "lift": {
+    "stroke_mm": 300,
+    "source": "user_confirmed",
+    "cad_retracted_arm_mount_z_mm": 644,
+    "extended_arm_mount_z_mm": 944,
+    "height_assumption": "Existing CAD pose is the fully retracted pose; extended height is inferred, not supplier verified",
+    "full_travel_validated": false,
+    "reference_poses_modeled": true,
+    "chain_path_checked_heights_mm": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300
+    ]
+  },
+  "camera_references": [
+    {
+      "name": "wrist",
+      "source_path": "/Users/zxwang/repos/SO-ARM100/Optional/Wrist_Cam_Plug_Mount_32x32_UVC_Module/stl/SO-ARM100_Plug_camera.stl",
+      "source_sha256": "ed85868998c80f31c4604f8d0a27234eed0c2566ba815d25a0d27d1fe58ee83b",
+      "triangle_count": 4540,
+      "interpreted_units": "mm; STL itself is unitless",
+      "bbox_mm": [
+        [
+          -37.09539031982422,
+          -87.52901458740234,
+          -5.000185012817383
+        ],
+        [
+          16.0,
+          17.420377731323242,
+          55.0
+        ]
+      ],
+      "size_mm": [
+        53.09539031982422,
+        104.94939231872559,
+        60.00018501281738
+      ],
+      "nominal_module_size_mm": [
+        32,
+        32
+      ],
+      "camera_mount_holes": [
+        {
+          "center_on_face_uv_mm": [
+            24.350999999981802,
+            -39.871130025150855
+          ],
+          "diameter_mm": 1.9999217963303617,
+          "circle_fit_rms_mm": 0.00016677391970279778
+        },
+        {
+          "center_on_face_uv_mm": [
+            24.350999999998493,
+            -66.90003205153836
+          ],
+          "diameter_mm": 1.9999918782549397,
+          "circle_fit_rms_mm": 0.00021721399530657943
+        },
+        {
+          "center_on_face_uv_mm": [
+            51.31999999999889,
+            -66.90003205153876
+          ],
+          "diameter_mm": 1.9999918782585777,
+          "circle_fit_rms_mm": 0.00021721399530696598
+        },
+        {
+          "center_on_face_uv_mm": [
+            51.31999999999491,
+            -39.87113002514675
+          ],
+          "diameter_mm": 1.999921796329452,
+          "circle_fit_rms_mm": 0.00016677391970350516
+        }
+      ],
+      "camera_hole_pitch_mm_approx": [
+        26.96900000001709,
+        27.02890202639201
+      ],
+      "source_fastener": "4 x M2 for camera; 4 x M2 for retention per original README",
+      "scope": "Plug-in attachment; retain original gripper_mount; candidate needs small interference relief and retention-hole check",
+      "editable_step_source": "/Users/zxwang/repos/SO-ARM100/Optional/Wrist_Cam_Plug_Mount_32x32_UVC_Module/stl/SO-ARM100 Plug camera.step",
+      "alternate_side_variant": "/Users/zxwang/repos/SO-ARM100/Optional/Wrist_Cam_Plug_Mount_32x32_UVC_Module/stl/wrist_cam_plug_left_side_for_right_arm_v0.stl",
+      "selection_status": "Adapted main plug-in reference installed; original one-piece replacement not used",
+      "retention": "Locate by plug/bore and secure by M2 screws; retain original printed gripper mounting body",
+      "legacy_unmodified_fit_check": "plugin_fit_check.json",
+      "adapted_geometry_check": "wrist_adaptation.json",
+      "adapted_stl": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Wrist_Plug_PingTi_Adapted_v1.stl",
+      "adapted_step": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Wrist_Plug_PingTi_Adapted_v1.step"
+    },
+    {
+      "name": "overhead",
+      "source_path": "/Users/zxwang/repos/SO-ARM100/Optional/Overhead_Cam_Mount_32x32_UVC_Module/stl/cam_mount_top.stl",
+      "source_sha256": "206762be157918967741eb53665cac796485c4609ac64d4c9444d85c7fcb2c4c",
+      "triangle_count": 1392,
+      "interpreted_units": "mm; STL itself is unitless",
+      "bbox_mm": [
+        [
+          -12.699999809265137,
+          190.0,
+          -18.3125
+        ],
+        [
+          45.32600021362305,
+          372.3380126953125,
+          18.311500549316406
+        ]
+      ],
+      "size_mm": [
+        58.026000022888184,
+        182.3380126953125,
+        36.624000549316406
+      ],
+      "nominal_module_size_mm": [
+        32,
+        32
+      ],
+      "camera_mount_holes": [
+        {
+          "center_on_face_uv_mm": [
+            -13.506117707913546,
+            -193.37113263783795
+          ],
+          "diameter_mm": 2.0112500798414668,
+          "circle_fit_rms_mm": 0.0007940993090265117
+        },
+        {
+          "center_on_face_uv_mm": [
+            13.504228410966153,
+            -193.2922328797082
+          ],
+          "diameter_mm": 2.009428240502841,
+          "circle_fit_rms_mm": 0.0006812744581667227
+        },
+        {
+          "center_on_face_uv_mm": [
+            13.522999877996186,
+            -166.35750371196022
+          ],
+          "diameter_mm": 2.0331962296047936,
+          "circle_fit_rms_mm": 0.0006077649212545148
+        },
+        {
+          "center_on_face_uv_mm": [
+            -13.454427660809152,
+            -166.41236748904225
+          ],
+          "diameter_mm": 1.8959225819533345,
+          "circle_fit_rms_mm": 0.0006950652779198244
+        }
+      ],
+      "camera_hole_pitch_mm_approx": [
+        27.02911758590973,
+        27.013628925877725
+      ],
+      "source_fastener": "4 x M2 for camera per original README",
+      "scope": "Top segment only; not a complete overhead support",
+      "adapted_stl": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Top_Camera_2020_Head_v1.stl"
+    }
+  ],
+  "layout": {
+    "main_controller": "Front chassis tray; official ROCK5B+ V1.2 DXF mounting holes; cooler, USB hub and 12V DC/DC reserved",
+    "lift_controller": "Left fixed tray with150x80x45mm placeholder; actual controller/connector dimensions still required",
+    "overhead_mount": "Native2020 frame: rear crossbar180mm, mast500mm, printed25degree camera head; attached to lift platform",
+    "wrist_mount": "Plug-in adapter with four M2 retaining ears using existing1.5mm pilot holes;52 jaw samples(-12..90deg)clear; original gripper retained",
+    "moving_harness": "760mm generic carrier, inner30x20mm and R50mm; h0/h300 geometry plus constant-length checks at7 heights; arm joint routing remains a schematic"
+  },
+  "not_yet_verified": [
+    "Controller exact mechanical/electrical model",
+    "Battery chemistry/full-charge voltage/current/price and connector confirmation",
+    "Actual camera lens, USB plug and video stability",
+    "Vendor extrusion, gusset and nut dimensions",
+    "Prototype print fit and fastener strength",
+    "Whole arm workspace, cable bend/twist endurance and stability/load validation"
+  ],
+  "cad_current": {
+    "document": "Mobile_Picker_Assembly_A_20261028",
+    "version": 9,
+    "exports": {
+      "f3d": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102.f3d",
+      "step": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102_retracted.step"
+    }
+  },
+  "power_architecture": "power_architecture.json",
+  "battery_selection": "battery_selection.json"
+}

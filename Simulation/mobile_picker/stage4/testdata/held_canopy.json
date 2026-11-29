@@ -1,0 +1,26 @@
+{
+  "joints": {
+    "base_yaw": -2.9531769954660456e-06,
+    "shoulder_pitch": 1.91641723160588e-06,
+    "elbow_pitch": 0.8000005711164037,
+    "wrist_pitch": -1.79999978628513,
+    "wrist_roll": -8.977760261901036e-08,
+    "gripper_moving": -1.3208912489158494e-08,
+    "lift_mid": 1.8109822642199557e-07,
+    "lift_top": 7.028273506955635e-08
+  },
+  "rejected_goal": {
+    "base_yaw": 0.04583314581595562,
+    "shoulder_pitch": 0.0,
+    "elbow_pitch": 0.8,
+    "wrist_pitch": -1.86,
+    "wrist_roll": 0.0,
+    "gripper_moving": 0.0,
+    "lift_mid": 0.0,
+    "lift_top": 0.0
+  },
+  "relative_position_m": [
+    -0.007506955629326361,
+    1.205092685644199
+  ]
+}

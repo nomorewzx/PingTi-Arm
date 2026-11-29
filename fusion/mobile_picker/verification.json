@@ -1,0 +1,129 @@
+{
+  "document": "Mobile_Picker_Assembly_A_20261028 v6",
+  "datafile_id": "urn:adsk.wipprod:dm.lineage:tH71nU3nR4eh5bXmZiJsSA",
+  "top_components": [
+    "01_4WD底盘_源V5_原生实体快照:1",
+    "03_升降立柱_源V1_收回姿态:1",
+    "06_PingTi机械臂_源v5:1",
+    "02_2020底架_背衬与定位销:1",
+    "04_立柱下转接板_200x180x8:1",
+    "05_立柱上转接板_160x140x8:1",
+    "07_机械臂仿形定位座与压板:1",
+    "08_安装紧固件_螺纹简化:1"
+  ],
+  "assembly_rigid_joints": 7,
+  "components": 230,
+  "native_solid_bodies": 653,
+  "arm_asbuilt_joints": 15,
+  "bounds_mm": [
+    [
+      -198.02,
+      -210.02,
+      -0.02
+    ],
+    [
+      198.02,
+      531.4343,
+      1026.0865
+    ]
+  ],
+  "feature_issues": [],
+  "interference_scope": {
+    "structural_bodies": 21,
+    "source_mating_bodies": 22,
+    "excluded": "简化紧固件螺纹包络、柔性保护垫的预期贴合面、源部件内部已有干涉、全行程运动包络",
+    "method": "Native temporary BRep pairwise intersections after bounding-box filter"
+  },
+  "interface_interferences": [],
+  "intersection_errors": [],
+  "intersection_pairs_checked": 29,
+  "t_slot_fastener_check": {
+    "fasteners": 20,
+    "rails": 4,
+    "interferences": [],
+    "errors": [],
+    "measured_axial_clearances_mm": [
+      {
+        "name": "角片M5x10:1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (1):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (2):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (3):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (4):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (5):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (6):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "角片M5x10 (7):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "压脚侧面M5x10:1",
+        "clearance": 0.3
+      },
+      {
+        "name": "压脚侧面M5x10 (1):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "压脚侧面M5x10 (2):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "压脚侧面M5x10 (3):1",
+        "clearance": 0.3
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定:1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (1):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (2):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (3):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (4):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (5):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (6):1",
+        "clearance": 0.8
+      },
+      {
+        "name": "下板M5x10_加1mm垫片_T槽固定 (7):1",
+        "clearance": 0.8
+      }
+    ]
+  },
+  "status": "verified_geometry"
+}

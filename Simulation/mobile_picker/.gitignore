@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+*.log
+
+# Scenes and evaluation fixtures written by the stage builders.
+/orchard.xml
+/robot_kinematics.xml
+/scene_evaluation_only.json
+/stage[2-5]/scene.xml
+/stage[23]/config.json
+/stage[23]/evaluation_scene_only.json
+/stage[235]/assets/
+/stage[45]/robot_guard.xml
+/stage[45]/collision_manifest.json
+/stage4/collision_assets/
+/stage5/config.json
+/stage5/robot_kinematics.xml
+
+# Recorded diagnostics and review media.
+stage[1-5]_results.json
+/stage3/probe_*.png
+/stage3/probe_observation.json
+/stage3/diagnostics/initial_pose_*
+/stage4/*.png
+/stage4/sweep_bound_proof.json
+/stage4/soarm_rest/*.png
+/stage4/soarm_rest/*.json
+/stage5/candidates.json

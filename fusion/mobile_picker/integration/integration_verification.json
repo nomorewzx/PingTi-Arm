@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "threshold_mm3": 0.01,
+  "counts": {
+    "new_rigid_bodies": 39,
+    "mating_and_original_bodies": 588,
+    "rigid_candidate_pairs": 25,
+    "chain_bodies": 38,
+    "chain_candidate_pairs": 0,
+    "cable_envelope_bodies": 442,
+    "cable_candidate_pairs": 34
+  },
+  "rigid_intersections": [],
+  "chain_intersections": [],
+  "cable_route_diagnostics": [],
+  "errors": [],
+  "feature_health_issues": [],
+  "excluded": [
+    "Original source internal collisions",
+    "Simplified fastener/thread engagement",
+    "Soft pads and straps",
+    "Unselected equipment reservation envelopes",
+    "Hidden raised-endpoint pose",
+    "Chain end-to-mount intended overlap",
+    "Whole arm workspace, optical field of view, cable flex lifetime, strength and electrical compatibility"
+  ],
+  "cable_diagnostics_scope": "Route envelopes, not physical connector or minimum-bend certification; reported crossings require local routing refinement"
+}

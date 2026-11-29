@@ -1,0 +1,28 @@
+{
+  "model": "BD-AGV2410",
+  "manufacturer": "杭州临安博达电源有限公司",
+  "source": "https://www.beyonderpower.com/?a=show&id=60",
+  "checked_date": "2026-11-02",
+  "nominal_voltage_v": 24,
+  "capacity_ah": 10,
+  "catalog_envelope_mm": [
+    205,
+    110,
+    95
+  ],
+  "catalog_mass_kg": 4,
+  "continuous_discharge_a": 15,
+  "overcurrent_trip_a": 50,
+  "chemistry": "Catalog permits ternary lithium or LiFePO4; exact supplied variant unresolved",
+  "modeling_scope": "Catalog overall envelope; no manufacturer CAD available; connectors and mass are not manufacturing-verified",
+  "purchase_status": "Not purchased; no verified live Taobao SKU or price",
+  "electrical_open_items": [
+    "Exact chemistry, full-charge voltage and cutoff",
+    "Lift controller input range and starting current",
+    "Arm peak and compute/USB load",
+    "Supplier terminal location and charger",
+    "Fuse and connector current rating"
+  ],
+  "mounting": "Low rear deck tray, mechanical stops and two metal retention bars/straps; top extraction clearance reserved",
+  "role_confirmed_by_user": "Lift24V, ROCK5B+12V, PingTi arm12V; chassis remains independently powered"
+}

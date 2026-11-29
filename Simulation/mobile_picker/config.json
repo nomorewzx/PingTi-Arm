@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "camera_resolution": [
+    640,
+    480
+  ],
+  "fps": 20,
+  "fruit_radius_prior_m": 0.022,
+  "basket_rim_height_prior_m": 0.6,
+  "robot_source": "Fusion V9 STEP, original CAD joint axes",
+  "camera_module_mm": [
+    32,
+    32
+  ],
+  "camera_fovy_deg": {
+    "top": 110,
+    "wrist": 100
+  },
+  "optics": "Assumed pinhole intrinsics; not measured lens calibration",
+  "wrist_optical_center_cad_m": [
+    -0.0061649889639160856,
+    0.4330446691768941,
+    1.0686918553691531
+  ],
+  "tcp_cad_m": [
+    -0.01393,
+    0.5035,
+    1.00177
+  ],
+  "gripper_opening": "Nominal 0..100 percent maps linearly to raw CAD -12..90 degrees; not measured physical aperture",
+  "finger_collision_patches": "Invisible; inner-face contact patches fitted to the V9 native finger STL; CAD geometry remains visible",
+  "gripper_appearance": "Source Fusion STEP per-body materials, translated with native-view appearance fit; see assets/fusion_gripper_materials.json; approximate satin/painted response",
+  "lift_motion_limits": {
+    "max_velocity_m_s": 0.02,
+    "max_acceleration_m_s2": 0.04,
+    "stroke_m": 0.3,
+    "planning_margin": 0.95,
+    "source": "User-approved provisional simulation assumptions; not vendor specifications"
+  },
+  "dynamics": "Estimated inertias, planar flat-ground base, two coupled 150 mm lift stages; no tire slip model",
+  "grasp": "Contact-gated weld assist, no object teleportation; stem releases only under measured constraint load during pull"
+}

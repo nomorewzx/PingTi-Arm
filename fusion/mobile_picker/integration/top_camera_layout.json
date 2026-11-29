@@ -1,0 +1,28 @@
+{
+  "mast_length_mm": 500,
+  "crossbar_length_mm": 180,
+  "head_reference": "SO-ARM100 Optional/Overhead_Cam_Mount_32x32_UVC_Module/stl/cam_mount_top.stl",
+  "head_redesigned_for_2020": true,
+  "camera_plate_center_retracted_mm": [
+    0,
+    -32,
+    1172
+  ],
+  "camera_plate_center_extended_mm": [
+    0,
+    -32,
+    1472
+  ],
+  "camera_optical_axis": [
+    0,
+    0.42261826174069944,
+    -0.9063077870366499
+  ],
+  "mounting_pitch_mm": [
+    27,
+    27
+  ],
+  "camera_model_scope": "32x32 generic UVC envelope; lens/connector actual model unresolved",
+  "field_of_view_validated": false,
+  "support_strength_validated": false
+}

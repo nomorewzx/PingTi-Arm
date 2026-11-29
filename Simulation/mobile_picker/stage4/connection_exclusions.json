@@ -1,0 +1,1061 @@
+{
+  "explicit_connected_joint_pair_exclusions": [
+    {
+      "geoms": [
+        "self_part_235",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂仿形定位座_0p2间隙:1/机械臂仿形定位座_0p2间隙",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_235",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂仿形定位座_0p2间隙:1/机械臂仿形定位座_0p2间隙",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_235",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂仿形定位座_0p2间隙:1/机械臂仿形定位座_0p2间隙",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_236",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_-1:1/压板等高支座_-1",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_236",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_-1:1/压板等高支座_-1",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_236",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_-1:1/压板等高支座_-1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_237",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_237",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_237",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_238",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_238",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_238",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_-1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_239",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_1:1/压板等高支座_1",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_239",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_1:1/压板等高支座_1",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_239",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+压板等高支座_1:1/压板等高支座_1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_240",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_240",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_240",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/金属压板_接触面留0p2保护垫",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_241",
+        "self_part_291"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_241",
+        "self_part_292"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_241",
+        "self_part_315"
+      ],
+      "parts": [
+        "07_机械臂仿形定位座与压板:1+机械臂底座压板_1:1/保护垫_0p2_试配",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_289",
+        "self_part_294"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+elbow_link:1/strong_elbow_link_native_v2",
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_289",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+elbow_link:1/strong_elbow_link_native_v2",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_289",
+        "self_part_309"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+elbow_link:1/strong_elbow_link_native_v2",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_289",
+        "self_part_310"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+elbow_link:1/strong_elbow_link_native_v2",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_289",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+elbow_link:1/strong_elbow_link_native_v2",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_290",
+        "self_part_294"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_mount_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_290",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_mount_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_290",
+        "self_part_309"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_mount_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_290",
+        "self_part_310"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_mount_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_290",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_mount_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_293"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_base_yaw:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_305"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_306"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body2"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_307"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body3"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_309"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_310"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_291",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_293"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_base_yaw:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_305"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_306"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body2"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_307"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body3"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_309"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_310"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_292",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_shoulder_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_293",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_base_yaw:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_295"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+gripper_mount:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_296"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻:1/侧耳_M2x8_原孔自攻"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_297"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (f8eedcee-da4c-41f1-bb9a-48e4038e8357):1/侧耳_M2x8_原孔自攻"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_298"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (53ea53cd-f699-46ae-b183-148e4689c69c):1/侧耳_M2x8_原孔自攻"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_299"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (54be0d77-4957-412c-b753-667753ed4e04):1/侧耳_M2x8_原孔自攻"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_300"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络:1/相机M2x8_包络"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_301"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (1a811aa0-0c27-45c3-8be0-69ede5511227):1/相机M2x8_包络"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_302"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (a92029cc-a00b-44b3-8a42-69b1ef060f58):1/相机M2x8_包络"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_303"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (9aeb9762-72b7-4cb8-a2b5-9d31a0117dc9):1/相机M2x8_包络"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_311"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_pitch:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_312"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_313"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部UVC相机_32x32_PCB包络:1/腕部相机PCB_外侧安装_镜头朝夹爪"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_314"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部镜头_Ø13x14包络:1/腕部镜头_朝夹爪工作区"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_294",
+        "self_part_317"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+wrist_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+Plug相机座_PingTi适配_侧耳锁紧_夹爪避让:1/Body2"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_295",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+gripper_mount:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_295",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+gripper_mount:1/Body1",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_296",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻:1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_296",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻:1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_297",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (f8eedcee-da4c-41f1-bb9a-48e4038e8357):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_297",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (f8eedcee-da4c-41f1-bb9a-48e4038e8357):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_298",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (53ea53cd-f699-46ae-b183-148e4689c69c):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_298",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (53ea53cd-f699-46ae-b183-148e4689c69c):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_299",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (54be0d77-4957-412c-b753-667753ed4e04):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_299",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (54be0d77-4957-412c-b753-667753ed4e04):1/侧耳_M2x8_原孔自攻",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_300",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络:1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_300",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络:1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_301",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (1a811aa0-0c27-45c3-8be0-69ede5511227):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_301",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (1a811aa0-0c27-45c3-8be0-69ede5511227):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_302",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (a92029cc-a00b-44b3-8a42-69b1ef060f58):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_302",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (a92029cc-a00b-44b3-8a42-69b1ef060f58):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_303",
+        "self_part_304"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (9aeb9762-72b7-4cb8-a2b5-9d31a0117dc9):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_303",
+        "self_part_308"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (9aeb9762-72b7-4cb8-a2b5-9d31a0117dc9):1/相机M2x8_包络",
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_304",
+        "self_part_311"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_pitch:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_304",
+        "self_part_312"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_304",
+        "self_part_313"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部UVC相机_32x32_PCB包络:1/腕部相机PCB_外侧安装_镜头朝夹爪"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_304",
+        "self_part_314"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部镜头_Ø13x14包络:1/腕部镜头_朝夹爪工作区"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_304",
+        "self_part_317"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_roll:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+Plug相机座_PingTi适配_侧耳锁紧_夹爪避让:1/Body2"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_305",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_306",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body2",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_307",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+base_link (1):1/Body3",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Yaw bearing to fixed arm base / bolted locating seat"
+    },
+    {
+      "geoms": [
+        "self_part_308",
+        "self_part_312"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_gripper:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_308",
+        "self_part_313"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部UVC相机_32x32_PCB包络:1/腕部相机PCB_外侧安装_镜头朝夹爪"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_308",
+        "self_part_314"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部镜头_Ø13x14包络:1/腕部镜头_朝夹爪工作区"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_308",
+        "self_part_317"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1",
+        "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+Plug相机座_PingTi适配_侧耳锁紧_夹爪避让:1/Body2"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_309",
+        "self_part_311"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_pitch:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_309",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_2:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_310",
+        "self_part_311"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_pitch:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_310",
+        "self_part_315"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_elbow_pitch_1:1/Body1",
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_311",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+STS3215_wrist_pitch:1/Body1",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    },
+    {
+      "geoms": [
+        "self_part_315",
+        "self_part_316"
+      ],
+      "parts": [
+        "06_PingTi机械臂_源v5:1+base_yaw_link:1/Body1",
+        "06_PingTi机械臂_源v5:1+shoulder_link:1/Body1"
+      ],
+      "reason": "Adjacent actuated-link joint connection"
+    }
+  ],
+  "scope": "Same rigid and support-to-support fixed/nested assemblies also omitted; arm-to-support and nonadjacent arm pairs checked. Camera mast is never excluded from yaw/arm checks."
+}

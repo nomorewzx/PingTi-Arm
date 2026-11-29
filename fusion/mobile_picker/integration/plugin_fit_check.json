@@ -1,0 +1,85 @@
+{
+  "cad_modified": false,
+  "scope": "Current arm pose, native printed parts/servos only; camera board, screws, cables and full motion are excluded",
+  "body_tests": [
+    {
+      "part": "wrist_link:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.0,
+      "is_penetration": false
+    },
+    {
+      "part": "gripper_mount:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.0,
+      "is_penetration": false
+    },
+    {
+      "part": "STS3215_wrist_roll:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.0,
+      "is_penetration": false
+    },
+    {
+      "part": "moving_gripper:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.25847124536806415,
+      "is_penetration": true
+    },
+    {
+      "part": "STS3215_gripper:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.0,
+      "is_penetration": false
+    }
+  ],
+  "transform_gripper_from_plug_cm": [
+    0.0,
+    0.0,
+    1.0,
+    -3.52,
+    0.0,
+    -1.0,
+    0.0,
+    0.1060188298624651,
+    1.0,
+    0.0,
+    0.0,
+    2.251502326993718,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "plug_bbox_in_gripper_mm": [
+    [
+      -40.199999999999996,
+      -16.360188537043246,
+      -14.581738584363915
+    ],
+    [
+      19.800000000000004,
+      88.58966191505897,
+      38.51502350835578
+    ]
+  ],
+  "nominal_plug_diameter_mm": 14.8,
+  "gripper_bore_diameter_mm": 15.0,
+  "nominal_radial_clearance_mm": 0.1,
+  "plug_boss_length_mm": 8.0,
+  "assembly_fastener_hole_pitch_in_plug_mm": [
+    19.09634402407374,
+    25.3606099630487
+  ],
+  "mounting_fasteners_verified": false,
+  "mounting_note": "Existing side bore supports locating; four retention screw locations must be checked against the original printed body. Do not assume tool-free retention or existing pilot holes.",
+  "penetrating_pairs": [
+    {
+      "part": "moving_gripper:1",
+      "boolean_ok": true,
+      "intersection_mm3": 0.25847124536806415,
+      "is_penetration": true
+    }
+  ],
+  "boolean_errors": []
+}

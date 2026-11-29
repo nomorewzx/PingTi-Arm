@@ -1,0 +1,485 @@
+{
+  "source_step": "/Users/zxwang/repos/PingTi-Arm/fusion/mobile_picker/integration/exports/Mobile_Picker_Integrated_20261102_retracted.step",
+  "source_sha256": "4468ab730d3993577956e12308ac4e1584fbff4e725c3dd1ae2e7cfb4d432e89",
+  "mapping": "Actual Fusion STEP body style/color; original unmodified triangles split in source concatenation order",
+  "shading": "MuJoCo specular/shininess approximate satin and painted surfaces; Fusion edge outlines and environment lighting are not transferred",
+  "reference_appearance_fit": "assets/fusion_appearance_calibration.json",
+  "materials": {
+    "fusion_steel_satin": {
+      "source_name": "Steel - Satin",
+      "source_rgba": [
+        0.627450980392157,
+        0.627450980392157,
+        0.627450980392157,
+        1.0
+      ],
+      "rgba": [
+        0.5368191721132898,
+        0.5261234928754112,
+        0.5027402265253929,
+        1.0
+      ],
+      "specular": 0.18,
+      "shininess": 0.2
+    },
+    "fusion_integration_black": {
+      "source_name": "Integration_black",
+      "source_rgba": [
+        0.156862745098039,
+        0.184313725490196,
+        0.227450980392157,
+        1.0
+      ],
+      "rgba": [
+        0.0019129603060736463,
+        0.001900343470721621,
+        0.0019275506812894661,
+        1.0
+      ],
+      "specular": 0.08,
+      "shininess": 0.08
+    },
+    "fusion_integration_green": {
+      "source_name": "Integration_green",
+      "source_rgba": [
+        0.16078431372549,
+        0.525490196078431,
+        0.294117647058824,
+        1.0
+      ],
+      "rgba": [
+        0.023964681009824622,
+        0.1451173850835297,
+        0.051320397781016006,
+        1.0
+      ],
+      "specular": 0.08,
+      "shininess": 0.08
+    },
+    "fusion_integration_cyan": {
+      "source_name": "Integration_cyan",
+      "source_rgba": [
+        0.137254901960784,
+        0.619607843137255,
+        0.737254901960784,
+        1.0
+      ],
+      "rgba": [
+        0.0168992521933698,
+        0.2674892395982784,
+        0.3604648712977276,
+        1.0
+      ],
+      "specular": 0.08,
+      "shininess": 0.08
+    }
+  },
+  "meshes": [
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+gripper_mount:1/Body1",
+      "group": "roll",
+      "file": "fusion_roll_00.stl",
+      "geom": "visual_roll_arm_0",
+      "material": "fusion_steel_satin",
+      "source_appearance": {
+        "name": "Steel - Satin",
+        "rgba": [
+          0.627450980392157,
+          0.627450980392157,
+          0.627450980392157,
+          1.0
+        ]
+      },
+      "triangles": 10610,
+      "bounds_m": [
+        [
+          -0.03352945297956467,
+          0.4250202476978302,
+          0.9775038361549377
+        ],
+        [
+          0.03167054429650307,
+          0.5313952565193176,
+          1.0255038738250732
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻:1/侧耳_M2x8_原孔自攻",
+      "group": "roll",
+      "file": "fusion_roll_01.stl",
+      "geom": "visual_roll_fusion_01",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.02497054636478424,
+          0.44582024216651917,
+          0.9792038798332214
+        ],
+        [
+          0.02837054617702961,
+          0.4492202401161194,
+          0.9892038702964783
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (f8eedcee-da4c-41f1-bb9a-48e4038e8357):1/侧耳_M2x8_原孔自攻",
+      "group": "roll",
+      "file": "fusion_roll_02.stl",
+      "geom": "visual_roll_fusion_02",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.02497054636478424,
+          0.45852023363113403,
+          0.9792038798332214
+        ],
+        [
+          0.02837054617702961,
+          0.46192023158073425,
+          0.9892038702964783
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (53ea53cd-f699-46ae-b183-148e4689c69c):1/侧耳_M2x8_原孔自攻",
+      "group": "roll",
+      "file": "fusion_roll_03.stl",
+      "geom": "visual_roll_fusion_03",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.02497054636478424,
+          0.44582024216651917,
+          1.0138038396835327
+        ],
+        [
+          0.02837054617702961,
+          0.4492202401161194,
+          1.0238038301467896
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+侧耳_M2x8_原孔自攻 (54be0d77-4957-412c-b753-667753ed4e04):1/侧耳_M2x8_原孔自攻",
+      "group": "roll",
+      "file": "fusion_roll_04.stl",
+      "geom": "visual_roll_fusion_04",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.02497054636478424,
+          0.45852023363113403,
+          1.0138038396835327
+        ],
+        [
+          0.02837054617702961,
+          0.46192023158073425,
+          1.0238038301467896
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络:1/相机M2x8_包络",
+      "group": "roll",
+      "file": "fusion_roll_05.stl",
+      "geom": "visual_roll_fusion_05",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.00563501100987196,
+          0.4213555157184601,
+          1.0835707187652588
+        ],
+        [
+          0.009035010822117329,
+          0.43155965209007263,
+          1.090243935585022
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (1a811aa0-0c27-45c3-8be0-69ede5511227):1/相机M2x8_包络",
+      "group": "roll",
+      "file": "fusion_roll_06.stl",
+      "geom": "visual_roll_fusion_06",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          0.00563501100987196,
+          0.4099448025226593,
+          1.0591003894805908
+        ],
+        [
+          0.009035010822117329,
+          0.42014896869659424,
+          1.065773606300354
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (a92029cc-a00b-44b3-8a42-69b1ef060f58):1/相机M2x8_包络",
+      "group": "roll",
+      "file": "fusion_roll_07.stl",
+      "geom": "visual_roll_fusion_07",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          -0.021364988759160042,
+          0.4213555157184601,
+          1.0835707187652588
+        ],
+        [
+          -0.017964988946914673,
+          0.43155965209007263,
+          1.090243935585022
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+相机M2x8_包络 (9aeb9762-72b7-4cb8-a2b5-9d31a0117dc9):1/相机M2x8_包络",
+      "group": "roll",
+      "file": "fusion_roll_08.stl",
+      "geom": "visual_roll_fusion_08",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 284,
+      "bounds_m": [
+        [
+          -0.021364988759160042,
+          0.4099448025226593,
+          1.0591003894805908
+        ],
+        [
+          -0.017964988946914673,
+          0.42014896869659424,
+          1.065773606300354
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+moving_gripper:1/Body1",
+      "group": "jaw",
+      "file": "fusion_jaw_09.stl",
+      "geom": "visual_jaw_arm_0",
+      "material": "fusion_steel_satin",
+      "source_appearance": {
+        "name": "Steel - Satin",
+        "rgba": [
+          0.627450980392157,
+          0.627450980392157,
+          0.627450980392157,
+          1.0
+        ]
+      },
+      "triangles": 6762,
+      "bounds_m": [
+        [
+          -0.03484795615077019,
+          0.4382856488227844,
+          0.978053867816925
+        ],
+        [
+          -0.012548915110528469,
+          0.5302770733833313,
+          1.0260539054870605
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+STS3215_gripper:1/Body1",
+      "group": "roll",
+      "file": "fusion_roll_10.stl",
+      "geom": "visual_roll_black_0",
+      "material": "fusion_steel_satin",
+      "source_appearance": {
+        "name": "Steel - Satin",
+        "rgba": [
+          0.627450980392157,
+          0.627450980392157,
+          0.627450980392157,
+          1.0
+        ]
+      },
+      "triangles": 7192,
+      "bounds_m": [
+        [
+          -0.033929452300071716,
+          0.4370202422142029,
+          0.9816538691520691
+        ],
+        [
+          0.011470546014606953,
+          0.46182024478912354,
+          1.0212538242340088
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部UVC相机_32x32_PCB包络:1/腕部相机PCB_外侧安装_镜头朝夹爪",
+      "group": "roll",
+      "file": "fusion_roll_11.stl",
+      "geom": "visual_roll_fusion_11",
+      "material": "fusion_integration_green",
+      "source_appearance": {
+        "name": "Integration_green",
+        "rgba": [
+          0.16078431372549,
+          0.525490196078431,
+          0.294117647058824,
+          1.0
+        ]
+      },
+      "triangles": 604,
+      "bounds_m": [
+        [
+          -0.02216498926281929,
+          0.41123807430267334,
+          1.060530185699463
+        ],
+        [
+          0.009835011325776577,
+          0.426211953163147,
+          1.0902082920074463
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+腕部镜头_Ø13x14包络:1/腕部镜头_朝夹爪工作区",
+      "group": "roll",
+      "file": "fusion_roll_12.stl",
+      "geom": "visual_roll_fusion_12",
+      "material": "fusion_integration_black",
+      "source_appearance": {
+        "name": "Integration_black",
+        "rgba": [
+          0.156862745098039,
+          0.184313725490196,
+          0.227450980392157,
+          1.0
+        ]
+      },
+      "triangles": 140,
+      "bounds_m": [
+        [
+          -0.01266498863697052,
+          0.4167030453681946,
+          1.0628008842468262
+        ],
+        [
+          0.00033501104917377234,
+          0.4357917010784149,
+          1.0809221267700195
+        ]
+      ]
+    },
+    {
+      "source_part": "06_PingTi机械臂_源v5:1+09_Plug-in腕部相机_沿用原夹爪:1+Plug相机座_PingTi适配_侧耳锁紧_夹爪避让:1/Body2",
+      "group": "roll",
+      "file": "fusion_roll_13.stl",
+      "geom": "visual_roll_fusion_13",
+      "material": "fusion_integration_cyan",
+      "source_appearance": {
+        "name": "Integration_cyan",
+        "rgba": [
+          0.137254901960784,
+          0.619607843137255,
+          0.737254901960784,
+          1.0
+        ]
+      },
+      "triangles": 5934,
+      "bounds_m": [
+        [
+          -0.02332945354282856,
+          0.4114423096179962,
+          0.9822038412094116
+        ],
+        [
+          0.0366707406938076,
+          0.46453526616096497,
+          1.0900932550430298
+        ]
+      ]
+    }
+  ]
+}

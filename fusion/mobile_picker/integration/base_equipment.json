@@ -1,0 +1,69 @@
+{
+  "battery": {
+    "model": "BD-AGV2410",
+    "source": "https://www.beyonderpower.com/?a=show&id=60",
+    "body_bbox_mm": [
+      [
+        -102.5,
+        -209,
+        247
+      ],
+      [
+        102.5,
+        -99,
+        342
+      ]
+    ],
+    "tray_size_mm": [
+      250,
+      124,
+      3
+    ],
+    "retention": "2x25mm standard buckle straps + tray stops; upward removal",
+    "electrical_fit": "Not yet confirmed; nominal24V label does not mean regulated24V output",
+    "capacity_fit": "10Ah reference; actual load/current/duty cycle required"
+  },
+  "rock5bp": {
+    "source": "https://docs.radxa.com/en/rock5/rock5b/download",
+    "dxf_file": "ROCK 5B+ _V1.2_TOP.dxf",
+    "normalized_mounting_holes_mm": [
+      [
+        -46.603125,
+        111.479695
+      ],
+      [
+        46.546875,
+        111.479695
+      ],
+      [
+        -46.621875,
+        160.479695
+      ],
+      [
+        46.496875,
+        160.479695
+      ]
+    ],
+    "pcb_thickness_assumed_mm": 1.6,
+    "spacer_length_mm": 8,
+    "model_scope": "Official 2D outline/hole locations with simplified PCB; cooler/fan/interface envelopes are reservations"
+  },
+  "controller_reservation_mm": [
+    150,
+    80,
+    45
+  ],
+  "controller_bbox_mm": [
+    [
+      -145,
+      -75,
+      258
+    ],
+    [
+      -65,
+      75,
+      303
+    ]
+  ],
+  "main_power": "Independent chassis supply retained; added battery assumed auxiliary pending user reply"
+}

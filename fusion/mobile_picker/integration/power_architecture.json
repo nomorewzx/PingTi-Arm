@@ -1,0 +1,45 @@
+{
+  "user_confirmed": true,
+  "chassis": "Existing independent24V supply retained; USB data to ROCK5B+",
+  "added_battery": "BD-AGV2410 nominal24V10Ah catalog envelope; final chemistry/full-charge voltage/current pending",
+  "branches": [
+    {
+      "load": "lift column/controller",
+      "required_voltage_v": 24,
+      "path": "Fused battery branch, optional regulated24V power processing if controller input range requires it",
+      "reservation_mm": [
+        110,
+        55,
+        28
+      ]
+    },
+    {
+      "load": "ROCK5B+ and USB cameras",
+      "required_voltage_v": 12,
+      "path": "Independent DC/DC branch -> suitable12V USB-C power interface",
+      "reservation_mm": [
+        110,
+        55,
+        28
+      ],
+      "power_rating": "At least Radxa requirement plus actual peripheral/startup margin; converter not yet selected"
+    },
+    {
+      "load": "PingTi servos and motor interface",
+      "required_voltage_v": 12,
+      "path": "Independent DC/DC at rear under battery tray ->12V cable through drag chain",
+      "reservation_mm": [
+        120,
+        80,
+        40
+      ],
+      "current_rating": "Determine from actual peak/current measurements; not yet selected"
+    }
+  ],
+  "not_finalized": [
+    "Battery full-charge voltage vs lift controller allowed range",
+    "Battery BMS continuous/peak rating vs concurrent lift/servo/compute load",
+    "Wire gauge, voltage drop, fuse/connector and charger ratings",
+    "Converter thermal dissipation and camera USB power stability"
+  ]
+}
